@@ -1,0 +1,157 @@
+2026-12-08 20:16:35,896 [INFO] (nitrostack): Scanning terms text (215 chars)
+2026-12-08 20:16:35,897 [INFO] (nitrostack): Scan scan-streamplus-a7b585 found 5 flags, severity=high
+2026-12-08 20:16:57,089 [INFO] (nitrostack): Hidden cost: Platform Access Fee 4.99 monthly -> 59.88/yr
+2026-12-08 20:17:06,609 [INFO] (nitrostack): Issuing risk card for scan-streamplus-a7b585 (high)
+2026-12-08 20:18:41,086 [INFO] (nitrostack): Scanning terms text (239 chars)
+2026-12-08 20:18:41,089 [INFO] (nitrostack): Scan scan-streamplus-67f676 found 5 flags, severity=high
+2026-12-08 20:18:41,094 [INFO] (nitrostack): Scanning terms text (232 chars)
+2026-12-08 20:18:41,095 [INFO] (nitrostack): Scan scan-melodymax-fe28e5 found 3 flags, severity=high
+2026-12-08 20:19:26,995 [INFO] (nitrostack): Comparing risk: scan-streamplus-67f676 vs scan-melodymax-fe28e5
+2026-12-08 20:19:26,996 [ERROR] (nitrostack.core.app_invocation): Tool compare-risk failed
+Traceback (most recent call last):
+  File "/Users/arya/nitroprojects/subscription-trap-detector/.venv/lib/python3.14/site-packages/nitrostack/core/app_invocation.py", line 359, in _call_real_tool
+    result = await run_pipeline(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<12 lines>...
+    )
+    ^
+  File "/Users/arya/nitroprojects/subscription-trap-detector/.venv/lib/python3.14/site-packages/nitrostack/core/pipeline.py", line 296, in run_pipeline
+    raise e
+  File "/Users/arya/nitroprojects/subscription-trap-detector/.venv/lib/python3.14/site-packages/nitrostack/core/pipeline.py", line 285, in run_pipeline
+    return await execute_handler_flow()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/arya/nitroprojects/subscription-trap-detector/.venv/lib/python3.14/site-packages/nitrostack/core/pipeline.py", line 281, in execute_handler_flow
+    return await current_next()
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/arya/nitroprojects/subscription-trap-detector/.venv/lib/python3.14/site-packages/nitrostack/core/pipeline.py", line 252, in call_target
+    return await handler(*current_args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/arya/nitroprojects/subscription-trap-detector/modules/report/report_tools.py", line 83, in compare_risk
+    raise ValueError(f"Unknown scan ID: {scan_id}. Run scan-terms first.")
+ValueError: Unknown scan ID: scan-streamplus-67f676. Run scan-terms first.
+2026-12-08 20:20:01,665 [INFO] (nitrostack): Comparing risk: scan-streamplus-67f676 vs scan-melodymax-fe28e5
+2026-12-08 20:20:01,665 [ERROR] (nitrostack.core.app_invocation): Tool compare-risk failed
+Traceback (most recent call last):
+  File "/Users/arya/nitroprojects/subscription-trap-detector/.venv/lib/python3.14/site-packages/nitrostack/core/app_invocation.py", line 359, in _call_real_tool
+    result = await run_pipeline(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<12 lines>...
+    )
+    ^
+  File "/Users/arya/nitroprojects/subscription-trap-detector/.venv/lib/python3.14/site-packages/nitrostack/core/pipeline.py", line 296, in run_pipeline
+    raise e
+  File "/Users/arya/nitroprojects/subscription-trap-detector/.venv/lib/python3.14/site-packages/nitrostack/core/pipeline.py", line 285, in run_pipeline
+    return await execute_handler_flow()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/arya/nitroprojects/subscription-trap-detector/.venv/lib/python3.14/site-packages/nitrostack/core/pipeline.py", line 281, in execute_handler_flow
+    return await current_next()
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/arya/nitroprojects/subscription-trap-detector/.venv/lib/python3.14/site-packages/nitrostack/core/pipeline.py", line 252, in call_target
+    return await handler(*current_args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/arya/nitroprojects/subscription-trap-detector/modules/report/report_tools.py", line 83, in compare_risk
+    raise ValueError(f"Unknown scan ID: {scan_id}. Run scan-terms first.")
+ValueError: Unknown scan ID: scan-streamplus-67f676. Run scan-terms first.
+2026-12-08 20:20:05,811 [INFO] (nitrostack): Scanning terms text (239 chars)
+2026-12-08 20:20:05,812 [INFO] (nitrostack): Scan scan-streamplus-67f676 found 5 flags, severity=high
+2026-12-08 20:20:09,293 [INFO] (nitrostack): Comparing risk: scan-streamplus-67f676 vs scan-melodymax-fe28e5
+2026-12-08 20:20:09,294 [ERROR] (nitrostack.core.app_invocation): Tool compare-risk failed
+Traceback (most recent call last):
+  File "/Users/arya/nitroprojects/subscription-trap-detector/.venv/lib/python3.14/site-packages/nitrostack/core/app_invocation.py", line 359, in _call_real_tool
+    result = await run_pipeline(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<12 lines>...
+    )
+    ^
+  File "/Users/arya/nitroprojects/subscription-trap-detector/.venv/lib/python3.14/site-packages/nitrostack/core/pipeline.py", line 296, in run_pipeline
+    raise e
+  File "/Users/arya/nitroprojects/subscription-trap-detector/.venv/lib/python3.14/site-packages/nitrostack/core/pipeline.py", line 285, in run_pipeline
+    return await execute_handler_flow()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/arya/nitroprojects/subscription-trap-detector/.venv/lib/python3.14/site-packages/nitrostack/core/pipeline.py", line 281, in execute_handler_flow
+    return await current_next()
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/arya/nitroprojects/subscription-trap-detector/.venv/lib/python3.14/site-packages/nitrostack/core/pipeline.py", line 252, in call_target
+    return await handler(*current_args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/arya/nitroprojects/subscription-trap-detector/modules/report/report_tools.py", line 83, in compare_risk
+    raise ValueError(f"Unknown scan ID: {scan_id}. Run scan-terms first.")
+ValueError: Unknown scan ID: scan-melodymax-fe28e5. Run scan-terms first.
+2026-12-08 20:21:18,881 [INFO] (nitrostack): Comparing risk: scan-streamplus-67f676 vs scan-melodymax-fe28e5
+2026-12-08 20:21:18,882 [ERROR] (nitrostack.core.app_invocation): Tool compare-risk failed
+Traceback (most recent call last):
+  File "/Users/arya/nitroprojects/subscription-trap-detector/.venv/lib/python3.14/site-packages/nitrostack/core/app_invocation.py", line 359, in _call_real_tool
+    result = await run_pipeline(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<12 lines>...
+    )
+    ^
+  File "/Users/arya/nitroprojects/subscription-trap-detector/.venv/lib/python3.14/site-packages/nitrostack/core/pipeline.py", line 296, in run_pipeline
+    raise e
+  File "/Users/arya/nitroprojects/subscription-trap-detector/.venv/lib/python3.14/site-packages/nitrostack/core/pipeline.py", line 285, in run_pipeline
+    return await execute_handler_flow()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/arya/nitroprojects/subscription-trap-detector/.venv/lib/python3.14/site-packages/nitrostack/core/pipeline.py", line 281, in execute_handler_flow
+    return await current_next()
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/arya/nitroprojects/subscription-trap-detector/.venv/lib/python3.14/site-packages/nitrostack/core/pipeline.py", line 252, in call_target
+    return await handler(*current_args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/arya/nitroprojects/subscription-trap-detector/modules/report/report_tools.py", line 83, in compare_risk
+    raise ValueError(f"Unknown scan ID: {scan_id}. Run scan-terms first.")
+ValueError: Unknown scan ID: scan-streamplus-67f676. Run scan-terms first.
+2026-12-08 20:22:05,075 [INFO] (nitrostack): Scanning terms text (232 chars)
+2026-12-08 20:22:05,081 [INFO] (nitrostack): Scan scan-melodymax-fe28e5 found 3 flags, severity=high
+2026-12-08 20:22:33,208 [INFO] (nitrostack): Comparing risk: scan-streamplus-67f676 vs scan-melodymax-fe28e5
+2026-12-08 20:22:33,209 [ERROR] (nitrostack.core.app_invocation): Tool compare-risk failed
+Traceback (most recent call last):
+  File "/Users/arya/nitroprojects/subscription-trap-detector/.venv/lib/python3.14/site-packages/nitrostack/core/app_invocation.py", line 359, in _call_real_tool
+    result = await run_pipeline(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<12 lines>...
+    )
+    ^
+  File "/Users/arya/nitroprojects/subscription-trap-detector/.venv/lib/python3.14/site-packages/nitrostack/core/pipeline.py", line 296, in run_pipeline
+    raise e
+  File "/Users/arya/nitroprojects/subscription-trap-detector/.venv/lib/python3.14/site-packages/nitrostack/core/pipeline.py", line 285, in run_pipeline
+    return await execute_handler_flow()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/arya/nitroprojects/subscription-trap-detector/.venv/lib/python3.14/site-packages/nitrostack/core/pipeline.py", line 281, in execute_handler_flow
+    return await current_next()
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/arya/nitroprojects/subscription-trap-detector/.venv/lib/python3.14/site-packages/nitrostack/core/pipeline.py", line 252, in call_target
+    return await handler(*current_args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/arya/nitroprojects/subscription-trap-detector/modules/report/report_tools.py", line 83, in compare_risk
+    raise ValueError(f"Unknown scan ID: {scan_id}. Run scan-terms first.")
+ValueError: Unknown scan ID: scan-streamplus-67f676. Run scan-terms first.
+2026-12-08 20:24:38,244 [INFO] (nitrostack): Scanning terms text (239 chars)
+2026-12-08 20:24:38,248 [INFO] (nitrostack): Scan scan-streamplus-67f676 found 5 flags, severity=high
+2026-12-08 20:24:54,003 [INFO] (nitrostack): Comparing risk: scan-streamplus-67f676 vs scan-melodymax-fe28e5
+2026-12-08 20:25:12,446 [ERROR] (nitrostack.core.app_invocation): Tool issue-risk-card failed
+Traceback (most recent call last):
+  File "/Users/arya/nitroprojects/subscription-trap-detector/.venv/lib/python3.14/site-packages/nitrostack/core/app_invocation.py", line 359, in _call_real_tool
+    result = await run_pipeline(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<12 lines>...
+    )
+    ^
+  File "/Users/arya/nitroprojects/subscription-trap-detector/.venv/lib/python3.14/site-packages/nitrostack/core/pipeline.py", line 296, in run_pipeline
+    raise e
+  File "/Users/arya/nitroprojects/subscription-trap-detector/.venv/lib/python3.14/site-packages/nitrostack/core/pipeline.py", line 285, in run_pipeline
+    return await execute_handler_flow()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/arya/nitroprojects/subscription-trap-detector/.venv/lib/python3.14/site-packages/nitrostack/core/pipeline.py", line 281, in execute_handler_flow
+    return await current_next()
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/arya/nitroprojects/subscription-trap-detector/.venv/lib/python3.14/site-packages/nitrostack/core/pipeline.py", line 252, in call_target
+    return await handler(*current_args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/arya/nitroprojects/subscription-trap-detector/modules/report/report_tools.py", line 129, in issue_risk_card
+    raise ValueError("No matching scan found. Run scan-terms first and pass its scanId.")
+ValueError: No matching scan found. Run scan-terms first and pass its scanId.
+2026-12-08 20:25:20,541 [INFO] (nitrostack): Issuing risk card for scan-streamplus-67f676 (high)
+2026-12-08 20:26:28,573 [INFO] (nitrostack): Scanning terms text (215 chars)
+2026-12-08 20:26:28,576 [INFO] (nitrostack): Scan scan-streamplus-a7b585 found 5 flags, severity=high
+2026-12-08 20:26:38,564 [INFO] (nitrostack): Hidden cost: Platform Access Fee 4.99 monthly -> 59.88/yr
+2026-12-08 20:26:48,703 [INFO] (nitrostack): Issuing risk card for scan-streamplus-a7b585 (high)

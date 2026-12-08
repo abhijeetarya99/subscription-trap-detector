@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "subscription-trap-detector"
+version = "0.1.0"
+description = "My awesome MCP server"
+requires-python = ">=3.10"
+dependencies = [
+    "nitrostack>=0.5.0",
+]
+
+[tool.setuptools]
+py-modules = ["main", "app_module"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+namespaces = true
+exclude = ["tests*", ".venv*", "venv*", "node_modules*", "widgets*"]
+
+[tool.uv.sources]
+nitrostack = { path = "vendor/nitrostack" }
